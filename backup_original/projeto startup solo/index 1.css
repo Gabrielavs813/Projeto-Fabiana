@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}  
+
+nav{
+    background: #222;
+    padding: 4px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    text-align: center;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li{
+margin: 15px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration:none ;
+    font-size: 18px;
+}
+
+nav ul li a:hover{
+    color: #f39c12;
+}
+
+#home {
+    background:
+        linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)),
+        url(Gemini_Generated_Image_bsusjgbsusjgbsus.png) center/cover no-repeat;
+
+    color: white;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#home video{
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin-top: 30px;
+}
+
+#home h1{
+    font-size: 40px;
+    text-shadow: 1px 1px 2px;
+}
+#Sobre h2,
+#Solicitar\ Orçamento h2,
+#servico-dekstop h2,
+#servico-mobile h2,
+#contato h2 {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+#video{
+font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+
+/* Parágrafos das seções */
+#Sobre p,
+#Solicitar\ Orçamento p,
+#servico-dekstop p,
+#servico-mobile p,
+#contato p {
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+/* Labels do formulário de contato */
+#contato label {
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+#home p{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+section{
+    padding: 80px 20px;
+    text-align: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+form label{
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+form input, form textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button{
+    background: #222;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+form button:hover{
+    background: #f39c12;
+}
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer ul {
+    list-style: none;   
+    padding: 0;         
+    margin: 0;          
+}
+
+footer li {
+    list-style: none;   
+}
+
+#video-apresentacao{
+    background: linear-gradient(135deg, #f39c12, #e74c3c);
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+#video-apresentacao video{
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgb(248, 246, 246);
+}
+#video-apresentacao h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}

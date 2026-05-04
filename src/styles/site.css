@@ -1,0 +1,153 @@
+/*
+  Autor: Gabriel Alves Oliveira
+  Data: 2026-05-04
+  Propósito: Estilos do portfólio acadêmico.
+
+  Regras deste arquivo:
+  - usa variáveis CSS para paleta principal
+  - segue BEM simplificado para classes próprias (ex.: .portfolio__hint)
+  - mantém animações/transições leves (máximo 0.3s)
+*/
+
+:root {
+  --color-bg: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-text: #212529;
+  --color-muted: #495057;
+  --color-accent: #0dcaf0;
+
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.08);
+  --border: rgba(0, 0, 0, 0.12);
+
+  --transition: 0.25s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  padding-top: 64px;
+}
+
+/* Header (bloco) */
+.site-header .navbar {
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar .nav-link {
+  position: relative;
+  transition: color var(--transition) ease;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: 0.35rem;
+  height: 2px;
+  background: rgba(13, 202, 240, 0.9);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition) ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Seções */
+.section-hero {
+  padding: 72px 0 56px;
+}
+
+.section-video,
+.section-block {
+  padding: 64px 0;
+}
+
+.video-box {
+  max-width: 900px;
+}
+
+/* Card do portfólio (classe própria; BEM simplificado por bloco) */
+.portfolio-card {
+  background: var(--color-surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: transform var(--transition) ease, box-shadow var(--transition) ease;
+}
+
+.portfolio-card:hover {
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+
+/* Texto auxiliar (elemento BEM) */
+.portfolio__hint {
+  color: var(--color-muted);
+}
+
+.portfolio__message {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Botões e microinterações */
+.botao,
+.btn {
+  transition: transform var(--transition) ease, box-shadow var(--transition) ease, background-color var(--transition) ease, border-color var(--transition) ease;
+}
+
+.botao:hover,
+.btn:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.botao:active,
+.btn:active {
+  transform: translateY(1px);
+}
+
+/* Formulário */
+.form-control {
+  transition: border-color var(--transition) ease, box-shadow var(--transition) ease;
+}
+
+.form-control:focus {
+  border-color: rgba(13, 202, 240, 0.85);
+  box-shadow: 0 0 0 0.25rem rgba(13, 202, 240, 0.18);
+}
+
+.form-animado.is-sent .botao {
+  box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.18);
+}
+
+.portfolio__result {
+  border-radius: 12px;
+}
+
+/* Rodapé */
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: var(--color-surface);
+}
+
+/* Acessibilidade: reduz animações quando solicitado pelo usuário */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .navbar .nav-link,
+  .navbar .nav-link::after,
+  .botao,
+  .btn,
+  .form-control,
+  .portfolio-card {
+    transition: none;
+  }
+}
